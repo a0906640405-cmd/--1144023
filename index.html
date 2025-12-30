@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魏丞劭 | 護理專業生涯發展</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #FAF8F5; color: #4A3F35; font-family: sans-serif; }
+        .nav-active { border-bottom: 2px solid #8C6A42; color: #8C6A42; }
+        .tab-content { display: none; }
+        .active { display: block; animation: fadeIn 0.5s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .info-card { background: white; border: 1px solid #E5E1DA; transition: all 0.3s; height: 100%; }
+        .btn-link { background-color: #8C6A42; color: white; transition: background-color 0.2s; display: block; text-align: center; cursor: pointer; }
+        .btn-link:hover { background-color: #6F5435; }
+        .news-card { border-left: 8px solid #B91C1C; background: #FEF2F2; padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem; text-align: left; }
+        
+        /* 成績顏色樣式 */
+        .score-high { background-color: #D1FAE5; color: #065F46; border: 1px solid #34D399; }
+        .score-mid { background-color: #FEF3C7; color: #92400E; border: 1px solid #FBBF24; }
+        .score-low { background-color: #FEE2E2; color: #991B1B; border: 1px solid #F87171; }
+
+        /* 筆記摺疊樣式 */
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-open .accordion-content { max-height: 2000px; }
+        .accordion-icon { transition: transform 0.3s; }
+        .accordion-open .accordion-icon { transform: rotate(180deg); }
+    </style>
+</head>
+<body>
+
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex justify-center space-x-4 md:space-x-8 items-center text-xs md:text-base overflow-x-auto whitespace-nowrap">
+            <button onclick="showTab('home')" id="btn-home" class="nav-link nav-active font-medium pb-1">主頁</button>
+            <button onclick="showTab('personal')" id="btn-personal" class="nav-link font-medium pb-1">個人</button>
+            <button onclick="showTab('education')" id="btn-education" class="nav-link font-medium pb-1">進修</button>
+            <button onclick="showTab('learning')" id="btn-learning" class="nav-link font-medium pb-1">學習</button>
+            <button onclick="showTab('grades')" id="btn-grades" class="nav-link font-medium pb-1">成績</button>
+            <button onclick="showTab('notes')" id="btn-notes" class="nav-link font-medium pb-1">筆記</button>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-16">
+        
+        <section id="home" class="tab-content active text-center">
+            <h1 class="text-4xl font-bold tracking-tight text-[#8C6A42]">護理專業生涯發展</h1>
+            <p class="mt-4 text-stone-500 text-lg italic mb-12">魏丞劭的成長藍圖與專業進修之路</p>
+            
+            <div class="max-w-2xl mx-auto">
+                <div class="flex items-center justify-center mb-6">
+                    <span class="bg-[#B91C1C] text-white px-4 py-1 rounded-full text-sm font-bold tracking-widest">LATEST NEWS</span>
+                    <h2 class="text-2xl font-bold ml-4 text-stone-700">最新消息</h2>
+                </div>
+                <div class="news-card shadow-sm"><h3 class="text-xl font-bold text-[#B91C1C]">賀！解剖學炸開 🎉</h3><p class="text-stone-500 text-sm mt-1">護理之路必經的血淚洗禮。</p></div>
+                <div class="news-card shadow-sm"><h3 class="text-xl font-bold text-[#B91C1C]">賀！生理學炸開 🎊</h3><p class="text-stone-500 text-sm mt-1">學分我們明年見。</p></div>
+            </div>
+        </section>
+
+        <section id="personal" class="tab-content">
+            <div class="mb-10 flex flex-col items-center text-center">
+                <img src="https://image.pollinations.ai/prompt/cute%20fox%20nurse%20avatar,%20warm%20minimalist%20style" alt="頭像" class="w-32 h-32 rounded-full shadow-sm mb-4 object-cover">
+                <h2 class="text-3xl font-medium">魏丞劭</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left max-w-4xl mx-auto">
+                <div class="info-card p-8 rounded-3xl border-l-4 border-l-[#8C6A42]">
+                    <h3 class="font-bold text-xl mb-4 text-[#8C6A42]">個人特質分析</h3>
+                    <p class="text-stone-500 text-sm mb-4">💡 優勢：沉著果斷、適應力強、敢於冒險。</p>
+                    <p class="text-stone-500 text-sm">📊 性向：R（實際）、I（研究）、S（社會）。</p>
+                </div>
+                <div class="info-card p-8 rounded-3xl border-l-4 border-l-[#8C6A42]">
+                    <h3 class="font-bold text-xl mb-4 text-[#8C6A42]">未來規畫</h3>
+                    <ul class="text-stone-500 space-y-2 text-sm">
+                        <li>📍 近程：證照考取 (BLS/EMT/ACLS) 與 AI 學習。</li>
+                        <li>🚀 中程：急重症臨床累積與推動智慧護理。</li>
+                        <li>🌟 遠程：進修碩士學位與護理教育發展。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="tab-content">
+            <h2 class="text-2xl font-bold mb-10 text-center text-[#8C6A42]">進修領域</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto text-left text-sm">
+                <div class="info-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-lg mb-2 text-[#8C6A42]">台灣大學研究所</h3><p class="text-stone-500 mb-4">招生簡章與報考資訊。</p></div>
+                    <a href="https://exam.aca.ntu.edu.tw/grab/Brochure/detail.aspx" target="_blank" class="btn-link py-2 rounded-lg">查看網站</a>
+                </div>
+                <div class="info-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-lg mb-2 text-[#8C6A42]">陽明交通大學研究所</h3><p class="text-stone-500 mb-4">醫學與科技結合的先機。</p></div>
+                    <a href="https://exam.nycu.edu.tw/ma-me.php" target="_blank" class="btn-link py-2 rounded-lg">進入網站</a>
+                </div>
+                <div class="info-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-lg mb-2 text-[#8C6A42]">高雄醫學大學研究所</h3><p class="text-stone-500 mb-4">南部醫學重鎮報考流程。</p></div>
+                    <a href="https://enr.kmu.edu.tw" target="_blank" class="btn-link py-2 rounded-lg">開啟網站</a>
+                </div>
+                <div class="info-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div><h3 class="font-bold text-lg mb-2 text-[#8C6A42]">中山醫學大學研究所</h3><p class="text-stone-500 mb-4">中部核心大學招生動態。</p></div>
+                    <a href="https://recruit.csmu.edu.tw/p/405-1019-68546,c133.php?Lang=zh-tw" target="_blank" class="btn-link py-2 rounded-lg">查看資訊</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="learning" class="tab-content max-w-2xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-center text-[#8C6A42]">學習歷程與計畫</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="text-left flex-1">
+                        <h4 class="font-bold text-xl text-stone-700 mb-2">油漆式速記訓練</h4>
+                        <p class="text-sm text-stone-500 mb-2">網頁下滑油漆式速記訓練入口。</p>
+                        <span id="copy-msg" class="text-xs text-green-600 font-medium opacity-0 transition-opacity">密碼已複製！</span>
+                    </div>
+                    <a href="https://nursing.yzu.edu.tw/index.php/zh/" target="_blank" onclick="handleCopy('請填入密碼')" class="btn-link py-3 px-12 rounded-xl text-sm font-bold shadow-md w-full md:w-auto">登入</a>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="text-left flex-1"><h4 class="font-bold text-xl text-stone-700 mb-2">影片學習</h4><p class="text-sm text-stone-500">Osmosis 視覺化醫學學習資源。</p></div>
+                    <a href="http://www.youtube.com/@osmosis" target="_blank" class="btn-link py-3 px-12 rounded-xl text-sm font-bold shadow-md w-full md:w-auto">進入</a>
+                </div>
+                <div class="pt-10 text-center"><span class="text-stone-400 italic text-sm tracking-widest">—— 持續更新中 ——</span></div>
+            </div>
+        </section>
+
+        <section id="grades" class="tab-content max-w-2xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-center text-[#8C6A42]">成績紀錄統計</h2>
+            <div class="bg-white p-6 rounded-3xl border border-stone-200 shadow-sm mb-8 flex gap-4">
+                <input type="text" id="subj" placeholder="科目名稱" class="flex-1 border border-stone-200 p-3 rounded-xl text-sm outline-none">
+                <input type="number" id="scor" placeholder="分數" class="w-24 border border-stone-200 p-3 rounded-xl text-sm outline-none">
+                <button onclick="addGrade()" class="bg-[#8C6A42] text-white px-6 rounded-xl text-sm font-bold shadow-md">新增</button>
+            </div>
+            <div id="gradeList" class="space-y-3"></div>
+            <button onclick="clearGrades()" class="mt-8 text-stone-400 text-xs underline block mx-auto">清除所有紀錄</button>
+        </section>
+
+        <section id="notes" class="tab-content max-w-2xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-center text-[#8C6A42]">學習筆記紀錄</h2>
+            <div class="space-y-4">
+                <div class="bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm" id="accordion-1">
+                    <button onclick="toggleAccordion('accordion-1')" class="w-full flex justify-between items-center p-5 text-left hover:bg-stone-50">
+                        <span class="font-bold text-[#8C6A42]">解剖生理</span>
+                        <svg class="accordion-icon w-5 h-5 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-6 pt-0 border-t border-stone-50">
+                            <div class="border-2 border-dashed border-stone-300 rounded-2xl p-10 flex flex-col items-center justify-center bg-stone-50 min-h-[300px] relative overflow-hidden">
+                                <span class="text-5xl text-stone-300 mb-6 font-thin">+</span>
+                                <input type="file" id="note-upload" class="hidden" accept="image/*" onchange="previewImage(event)">
+                                <button onclick="document.getElementById('note-upload').click()" class="bg-[#8C6A42] text-white px-8 py-3 rounded-xl text-sm font-bold shadow-md">上傳筆記圖片</button>
+                                <img id="preview" class="hidden absolute inset-0 w-full h-full object-contain bg-white p-2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('nav-active'));
+            document.getElementById(tabId).classList.add('active');
+            document.getElementById('btn-' + tabId).classList.add('nav-active');
+        }
+
+        function toggleAccordion(id) { document.getElementById(id).classList.toggle('accordion-open'); }
+
+        function previewImage(event) {
+            const reader = new FileReader();
+            reader.onload = function(){
+                const output = document.getElementById('preview');
+                output.src = reader.result; output.classList.remove('hidden');
+            };
+            reader.readAsDataURL(event.target.files[0]);
+        }
+
+        function handleCopy(p) { navigator.clipboard.writeText(p).then(() => {
+            const m = document.getElementById('copy-msg'); m.style.opacity = '1'; setTimeout(() => m.style.opacity = '0', 2000);
+        }); }
+
+        let grades = JSON.parse(localStorage.getItem('grades_final')) || [];
+        function renderGrades() {
+            const list = document.getElementById('gradeList'); list.innerHTML = '';
+            grades.forEach((item, index) => {
+                let color = item.score >= 80 ? 'score-high' : (item.score >= 60 ? 'score-mid' : 'score-low');
+                list.innerHTML += `<div class="flex justify-between items-center p-4 rounded-2xl ${color} shadow-sm font-bold"><span>${item.subject}</span><div class="flex items-center gap-4"><span>${item.score}</span><button onclick="deleteGrade(${index})">✕</button></div></div>`;
+            });
+        }
+        function addGrade() {
+            const s = document.getElementById('subj').value, sc = document.getElementById('scor').value;
+            if(s && sc) { grades.push({subject: s, score: parseInt(sc)}); localStorage.setItem('grades_final', JSON.stringify(grades)); renderGrades(); }
+        }
+        function deleteGrade(i) { grades.splice(i, 1); localStorage.setItem('grades_final', JSON.stringify(grades)); renderGrades(); }
+        function clearGrades() { if(confirm("確定清除？")) { grades = []; localStorage.removeItem('grades_final'); renderGrades(); } }
+        renderGrades();
+    </script>
+</body>
+</html>
